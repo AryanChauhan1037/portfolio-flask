@@ -1,0 +1,6 @@
+This is a placeholder for Aryan Chauhan's resume.
+Please replace this file with the actual resume PDF file.
+
+The resume should be named "resume.pdf" and placed in the root directory of the Flask application.
+
+This file will be served when users click the "Download Resume" button.
